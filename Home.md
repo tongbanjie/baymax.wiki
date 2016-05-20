@@ -1,9 +1,7 @@
+####简介:
 baymax是铜板街开发的轻量级分库分表框架，支持多库多表。
 
-使用方法：
-baymax是铜板街开发的轻量级分库分表框架，支持多库多表。
-
-使用方法：
+####使用方法：
 
     <dependency>
         <groupId>com.tongbanjie.baymax</groupId>
