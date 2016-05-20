@@ -1,5 +1,12 @@
 ####简介:
-baymax是铜板街开发的轻量级分库分表框架，支持多库多表。
+baymax是铜板街开发的轻量级分库分表框架，支持多库多表
+
+![image](https://raw.githubusercontent.com/tongbanjie/baymax/master/wiki/0.png)
+![image](https://raw.githubusercontent.com/tongbanjie/baymax/master/wiki/1.png)
+![image](https://raw.githubusercontent.com/tongbanjie/baymax/master/wiki/2.png)
+![image](https://raw.githubusercontent.com/tongbanjie/baymax/master/wiki/3.png)
+![image](https://raw.githubusercontent.com/tongbanjie/baymax/master/wiki/4.png)
+![image](https://raw.githubusercontent.com/tongbanjie/baymax/master/wiki/5.png)
 
 ####使用方法：
     <!-- Maven配置 -->
