@@ -3,10 +3,16 @@
 
 一个插入时（insert）分表的例子 
 
+
+order_00, order_02 在 数据源 ds_0 中
+order_01, order_03 在 数据源 ds_1 中
+
+举例根据 ID 取余来分表，order_{xx} , xx = id % 4
 根据 ID 按 4 取余，分别到 4 个表中。
 
 baymax的配置文件
 ```xml
+    <!-- order 是个逻辑表明 -->
     <baymax:table tableName="order" namePatten="order_{00}">
         <baymax:columns>
             <!-- 根据 id 分表 -->
