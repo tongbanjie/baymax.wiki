@@ -3,22 +3,23 @@
 
 一个插入时（insert）分表的例子 
 
+假设现在有一个大表 order 表，将 order 表分成4张表, order_00,01,02,03。  
+order_00, order_02 两张表在 数据源 ds_0 中  
+order_01, order_03 两张表在 数据源 ds_1 中  
 
-order_00, order_02 在 数据源 ds_0 中
-order_01, order_03 在 数据源 ds_1 中
-
-举例根据 ID 取余来分表，order_{xx} , xx = id % 4
-根据 ID 按 4 取余，分别到 4 个表中。
+根据 ID 按 4 取余，分别到 4 个表中，order_{xx} , xx = id % 4
 
 baymax的配置文件
 ```xml
     <!-- order 是个逻辑表明 -->
     <baymax:table tableName="order" namePatten="order_{00}">
         <baymax:columns>
-            <!-- 根据 id 分表 -->
-            <baymax:column name="id"/>
+            <baymax:column name="id"/>  <!-- 根据 id 分表 -->
         </baymax:columns>
+
+        <!-- 具体分表的逻辑方法 -->
         <baymax:function class="com.tongbanjie.baymax.quickstart.c1.VirtualModFunction4_4"/>
+            
         <baymax:nodeMapping class="com.tongbanjie.baymax.router.strategy.SimpleTableNodeMapping">
             <!-- p0 代表是一个数据源，与 multipleDataSource 定义的 identity 对应 -->
 
@@ -32,4 +33,3 @@ baymax的配置文件
 
 对应的Java代码在：
 [QuickStartC1](https://github.com/tongbanjie/baymax/blob/master/baymax-quickstart/src/main/java/com/tongbanjie/baymax/quickstart/c1/QuickStartC1.java)
-
