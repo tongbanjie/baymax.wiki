@@ -9,6 +9,8 @@ baymax是铜板街开发的轻量级分库分表框架，支持多库多表
 ![image](https://raw.githubusercontent.com/tongbanjie/baymax/master/wiki/5.png)
 
 ####使用方法：
+
+```xml
     <!-- Maven配置 -->
     <dependency>
         <groupId>com.tongbanjie.baymax</groupId>
@@ -25,7 +27,7 @@ baymax是铜板街开发的轻量级分库分表框架，支持多库多表
         <artifactId>baymax-spring</artifactId>
         <version>3.0.0</version>
     </dependency>
-
+```
     <!-- 数据库配置 -->
     <bean id="dataSource_p1" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
         <property name="url">
