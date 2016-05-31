@@ -28,6 +28,7 @@ baymax是铜板街开发的轻量级分库分表框架，支持多库多表
         <version>3.0.0</version>
     </dependency>
 ```
+```xml
     <!-- 数据库配置 -->
     <bean id="dataSource_p1" class="com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method="close">
         <property name="url">
@@ -62,7 +63,8 @@ baymax是铜板街开发的轻量级分库分表框架，支持多库多表
         <property name="mapperLocations" value="classpath*:META-INF/mybatis/tables/*.xml" />
         <property name="dataSource" ref="multipleDataSource" />
     </bean>
-
+```
+```xml
     <!-- 路由配置 -->
     <?xml version="1.0" encoding="UTF-8"?>
     <beans xmlns="http://www.springframework.org/schema/beans"
@@ -85,3 +87,4 @@ baymax是铜板街开发的轻量级分库分表框架，支持多库多表
         </baymax:table>
         <!-- 一个表end -->
     </beans>
+```
