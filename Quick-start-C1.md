@@ -11,7 +11,7 @@ order_01, order_03 两张表在 数据源 ds_1 中
 
 baymax的配置文件
 ```xml
-    <!-- order 是个逻辑表明 -->
+    <!-- order 是个逻辑表名 -->
     <baymax:table tableName="order" namePatten="order_{00}">
         <baymax:columns>
             <baymax:column name="id"/>  <!-- 根据 id 分表 -->
